@@ -40,6 +40,12 @@ public class JobApplication {
     @JoinColumn(name = "resume_id")
     private Resume resume;
 
+    @Column(name = "cover_letter_path", length = 500)
+    private String coverLetterPath;
+
+    @Column(name = "cover_letter_text", columnDefinition = "TEXT")
+    private String coverLetterText;
+
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 30)
     private ApplicationStatus status = ApplicationStatus.PENDING;
